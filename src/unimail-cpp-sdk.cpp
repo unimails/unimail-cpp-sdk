@@ -159,8 +159,12 @@ UniResponse Unimail::send_email(const UnimailReq &req) {
     append_field(body, boundary, "authorization", this->key);
     append_field(body, boundary, "receiver",
                  join_with_semicolon(req.receivers));
-    append_field(body, boundary, "from", req.from);
-
+    if (!req.route.empty()) {
+        append_field(body, boundary, "route", req.route);
+    }
+    if (!req.from.empty()) {
+        append_field(body, boundary, "from", req.from);
+    }
     if (!req.cc.empty()) {
         append_field(body, boundary, "cc", req.cc);
     }

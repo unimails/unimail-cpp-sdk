@@ -62,6 +62,7 @@ int main() {
     unimail.set_language("zh");
     allcloud::UnimailReq req;
     req.receivers.push_back("receive email");
+    req.route = ""; // 路由, 可选项
     req.from = "cpp"; // 可选项
     // req.cc = "email";
     // req.bcc = "email";

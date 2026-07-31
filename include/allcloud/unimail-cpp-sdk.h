@@ -68,6 +68,10 @@ public:
 class UnimailReq {
 public:
     /**
+     * @brief 路由, 由服务商提供, 用于区分不同的邮件发送场景
+     */
+    std::string route;
+    /**
      * @brief 发件人邮箱地址，必须是已验证的发件人地址
      *
      */
@@ -133,7 +137,7 @@ public:
 class Unimail {
 public:
     Unimail(std::string key,
-            std::string host = std::string("https://uniapi.allcloud.top"));
+            std::string host = std::string("https://uniapi.allcloud.top/unimail"));
     virtual ~Unimail();
 
     void set_host(std::string host);

@@ -3,3 +3,5 @@ build/
 dist/
 .idea/
 .vs/
+*.DotSettings.user
+_ReSharper.*/

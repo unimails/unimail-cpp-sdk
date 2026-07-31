@@ -14,6 +14,7 @@ static allcloud::Unimail unimail(key);
 
 // UNIMAIL
 TEST(UNIMAIL_TEST1, _1) {
+    std::cout << "unimail version:" << allcloud::UNIMAIL_VERSION << std::endl;
     std::cout << ALLCLOUD_UNIMAIL_VERSION << std::endl;
     unimail.set_language("en");
     auto res = unimail.check_connection();
@@ -25,6 +26,7 @@ TEST(UNIMAIL_TEST1, _2) {
     unimail.set_language("zh");
     allcloud::UnimailReq req;
     req.receivers.push_back("i-curve@qq.com");
+    req.route = "test";
     req.from = "cpp";
     // req.cc = "email";
     // req.bcc = "email";
