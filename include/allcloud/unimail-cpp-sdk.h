@@ -77,6 +77,11 @@ public:
      */
     std::string from;
     /**
+     * @brief 发件人昵称, 可选
+     *
+     */
+    std::string nickname;
+    /**
      * @brief 收件人, 支持多个收件人
      *
      */

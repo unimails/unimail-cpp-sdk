@@ -1,7 +1,5 @@
 # unimail-cpp-sdk
 
-> The current SDK version is v2. If you need to use the previous v1 version, please switch to the v1 branch.
-
 This is a C++ SDK for Unimail. Quickly integrate into your project
 
 [中文文档](README_zh.md)
@@ -63,7 +61,8 @@ int main() {
     allcloud::UnimailReq req;
     req.receivers.push_back("receive email");
     req.route = ""; // route options
-    req.from = "cpp"; // options
+    req.from = "sender@email"; // options
+    // req.nickname = "sender nickname"; // options
     // req.cc = "email";
     // req.bcc = "email";
     req.subject = "title";

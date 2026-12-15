@@ -165,6 +165,9 @@ UniResponse Unimail::send_email(const UnimailReq &req) {
     if (!req.from.empty()) {
         append_field(body, boundary, "from", req.from);
     }
+    if (!req.nickname.empty()) {
+        append_field(body, boundary, "nickname", req.nickname);
+    }
     if (!req.cc.empty()) {
         append_field(body, boundary, "cc", req.cc);
     }

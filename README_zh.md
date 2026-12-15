@@ -1,7 +1,5 @@
 # unimail-cpp-sdk
 
-> 当前sdk的版本是v2, 如果你需要用以前的v1版本, 请切换v1分支
-
 unimail 的 c++ 语言 sdk, 快速集成到你的项目
 
 [english docs](README.md)
@@ -63,7 +61,8 @@ int main() {
     allcloud::UnimailReq req;
     req.receivers.push_back("receive email");
     req.route = ""; // 路由, 可选项
-    req.from = "cpp"; // 可选项
+    // req.from = "发件邮箱"; // 可选项
+    // req.nickname = "发件人昵称"; // 可选项
     // req.cc = "email";
     // req.bcc = "email";
     req.subject = "title";
