@@ -70,6 +70,7 @@ int main() {
     req.txt_content = "this is a email from cpp sdk.";
     req.html_content = "<h1>this is a email from cpp sdk. <span style=\"color: red\">red fond.</span></h1>";
     // add file attachment
+    // req.meta: map
     req.appendFile("att1.txt", "./attachment.txt");
     auto res = unimail.send_email(req);
     std::cout << res.to_string() << std::endl;

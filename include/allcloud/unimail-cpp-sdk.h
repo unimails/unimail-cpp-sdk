@@ -4,6 +4,7 @@
 #include <set>
 #include <memory>
 #include <vector>
+#include <map>
 
 namespace allcloud {
 enum class AttachmentType {
@@ -116,6 +117,10 @@ public:
      *
      */
     std::vector<EmailAttachment> attachments;
+    /**
+     * @brief 附加信息，key-value形式，服务商可根据meta进行自定义处理
+     */
+    std::map<std::string, std::string> meta;
 
     /**
      * @brief 添加附件

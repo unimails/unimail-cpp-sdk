@@ -71,6 +71,7 @@ int main() {
     req.html_content = "<h1>this is a email from cpp sdk. <span style=\"color: red\">red fond.</span></h1>";
     // 添加那文件附件
     req.appendFile("att1.txt", "./attachment.txt");
+    // req.meta: map
     auto res = unimail.send_email(req);
     std::cout << res.to_string() << std::endl;
     assert(res.is_success());

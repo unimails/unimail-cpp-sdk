@@ -181,6 +181,11 @@ UniResponse Unimail::send_email(const UnimailReq &req) {
     if (!req.html_content.empty()) {
         append_field(body, boundary, "htmlContent", req.html_content);
     }
+    if (!req.meta.empty()) {
+        for (const auto &kv : req.meta) {
+            append_field(body, boundary, "meta[" + kv.first + "]", kv.second);
+        }
+    }
 
     for (size_t i = 0; i < req.attachments.size(); ++i) {
         const EmailAttachment &attachment = req.attachments[i];
